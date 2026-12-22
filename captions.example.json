@@ -1,0 +1,6 @@
+[
+  {"file": "screens/01-main.png",  "seconds": 6,  "caption": "The claim, in one line, over the product."},
+  {"file": "screens/02-flow.png",  "seconds": 12, "caption": "The core flow, on real data."},
+  {"file": "screens/03-guard.png", "seconds": 10, "caption": "The hard part: what happens when the model is wrong."},
+  {"file": "screens/04-url.png",   "seconds": 6,  "caption": "Live at <url>."}
+]

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><Project name> — Hack-Nation 8</title>
+<meta name="description" content="<One line: what it does, for whom, and the measurable claim.>">
+<style>
+  :root{--bg:#0b0d10;--fg:#e9eef5;--dim:#93a1b1;--acc:#4ade80;--card:#141922;--line:#232b37}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:860px;margin:0 auto;padding:56px 24px 72px}
+  .tag{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+  h1{font-size:clamp(32px,6vw,56px);line-height:1.05;margin:22px 0 12px;letter-spacing:-.02em}
+  .pitch{font-size:clamp(17px,2.4vw,21px);color:var(--dim);max-width:34em;margin:0 0 30px}
+  .links{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 44px}
+  .links a{color:var(--fg);text-decoration:none;border:1px solid var(--line);background:var(--card);padding:11px 18px;border-radius:10px;font-weight:600;font-size:15px}
+  .links a.primary{background:var(--acc);color:#07120a;border-color:var(--acc)}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:0 0 44px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .card h3{margin:0 0 6px;font-size:15px}
+  .card p{margin:0;color:var(--dim);font-size:14px}
+  h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:44px 0 14px;font-weight:600}
+  figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+  figure img{display:block;width:100%;height:auto}
+  footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:2px 6px;font-size:13px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <span class="tag">Hack-Nation 8 · &lt;challenge name&gt;</span>
+  <h1>&lt;Project name&gt;</h1>
+  <p class="pitch">&lt;One line: what it does, for whom, and the measurable claim.&gt;</p>
+
+  <nav class="links">
+    <a class="primary" href="&lt;live demo url&gt;">Open the demo</a>
+    <a href="&lt;repo url&gt;">GitHub</a>
+    <a href="&lt;demo video&gt;">Demo 60s</a>
+    <a href="&lt;tech video&gt;">Tech 60s</a>
+  </nav>
+
+  <div class="grid">
+    <div class="card"><h3>The problem</h3><p>&lt;Who is hurt, by how much. One number.&gt;</p></div>
+    <div class="card"><h3>What it does</h3><p>&lt;The action the user takes, and what they get.&gt;</p></div>
+    <div class="card"><h3>The hard part</h3><p>&lt;The one technical idea that makes this more than a wrapper.&gt;</p></div>
+  </div>
+
+  <h2>Screens</h2>
+  <figure><img src="screens/01-main.png" alt="&lt;The main screen&gt;"></figure>
+
+  <footer>Built in 24 hours at Hack-Nation Global AI Hackathon 8, 27–28 February 2027. MIT licence.</footer>
+</main>
+</body>
+</html>
